@@ -75,7 +75,7 @@ Any version number means it works.
 
 **Tell Git who you are.** Use the **same email** as your GitHub account:
 ```
-git config --global user.name "Akash Prabakaran"
+git config --global user.name "Gokul Balasubramanian"
 git config --global user.email "your.email@gmail.com"
 ```
 You do this once per laptop.
@@ -507,7 +507,7 @@ Today is Monday.
 Scripts can take input. Create **`scripts/greet.sh`**:
 ```bash
 #!/usr/bin/env bash
-# Greets whoever you name: bash scripts/greet.sh Akash
+# Greets whoever you name: bash scripts/greet.sh Gokul
 
 name="$1"
 
@@ -519,7 +519,7 @@ fi
 echo "Hello, $name!"
 ```
 ```bash
-bash scripts/greet.sh Akash
+bash scripts/greet.sh Gokul
 bash scripts/greet.sh
 ```
 - `$1` is the first word you type after the script's name. `name="$1"` keeps it in a **variable** called `name`, and `$name` uses it.
@@ -530,7 +530,7 @@ bash scripts/greet.sh
 
 Every command finishes with a number, its **exit code**: **0 means it worked**, anything else means it didn't. `echo $?` shows the last one:
 ```bash
-bash scripts/greet.sh Akash
+bash scripts/greet.sh Gokul
 echo $?
 bash scripts/greet.sh
 echo $?
